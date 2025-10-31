@@ -1,0 +1,30 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.loading {
+  opacity: 0.6;
+}
+
+.error {
+  color: #b00020;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
